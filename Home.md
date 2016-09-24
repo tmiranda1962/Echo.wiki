@@ -20,6 +20,7 @@ You can also ask some basic information about the Airing such as:
 * "When did it record?"
 * "What was the original airing date?" or "When did it originally air?"
 * "What's the title?"
+* "
 
 
 To watch the Airing say "Watch it in the \<name\>", or to watch it on he default UI just say "Watch it".  Note that the default UI behavior is explained in the section "Commands That Act Upon a Sage UI".
@@ -41,9 +42,21 @@ TBD.
 
 ### Sending Raw Commands
 You can send "raw" commands directly to the UI just as if you had pressed a button on the remote control.  To do this first make sure you have selected a default UI then just say "command \<name\>". For example:
-* "Command pause" will pause a recording if it is playing.
+* "Command pause" will pause a playback if a video is playing.
 * "Command guide" will jump to the programming guide.
 * "Command options" will bring up the options menu.
+* "Command volume up" will increase the volume.
+
+## Commands That Return Status
+* "What's the locator ID?"
+* "Is anything recording?"
+* "What's currently recording?"
+* "Are there any conflicts?"
+* "Are there any alerts?"
+* "Is my server up?"
+* "What's the heap usage?"
+* "How much disk space is available?"
+* "What's the status of my system?"
 
 ## Miscellaneous Commands
 ### Wait
@@ -51,3 +64,6 @@ If you want the Echo to continue waiting without ending your session, say "Wait"
 
 ### Debug
 To enable debugging say "debug on". To turn it off sage "debug off". When debugging is enabled various information will be written to the logfile, which is not accessible to the user but is accessible to me and will help me fix problems. You may notice commands take a little longer to execute when debugging is on.
+
+### Reboot
+To reboot your Sage server say "reboot". You will be asked to confirm the command before the server is rebooted.
