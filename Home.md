@@ -1,17 +1,37 @@
 # SageTV For Echo
 
+## Installation
+TBD.
+
+The first time you invoke the skill you will be prompted to enter the Locator ID of your SageTV server.  If you do not know the Locator ID it can be found in the Setup -> System Information menu. When prompted speak each hexidecimal digit one at a time.  You should wait until the Echo repeats the digit before speaking the next.  If the Echo does not get a digit correct say "no" and then say the digit again.
+
 # Commands
+## Commands that Act Upon Airings
+In SageTV every recording and video is an "Airing".  In this wiki I will use the terms interchangeably. When Airings are in focus you can do most of the same things that you are used to doing to recordings.  For example, you can:
+* Add it as a Favorite by saying "Add it as a Favorite".
+* Remove it as a Favorite by saying "Remove it as a Favorite".
+* Mark it Watched, or clear the Watched status by saying "Set it Watched", or "Clear Watched".
+
+To watch the Airings say "Watch it in the \<name\>", or to watch it on he default UI just say "Watch it".  Note that the default UI behavior is explained in the section "Commands That Act Upon a Sage UI".
+
+
+
 ## Commands That Act Upon a Sage UI
-In this wiki I will generally use the term "UI" or "context" to mean any SageTV extender or SageClient. This section contains all of the commands that act upon a Sage UIs.
+In this wiki I will generally use the term "UI" or "context" to mean any SageTV extender or SageClient. This section contains all of the commands that act upon Sage UIs.
 
 ### Naming The UIs
 In order to name the UIs you will need to install the Echo Plugin through the Plugin Manager.  Once that is done go to Setup -> Detailed Setup -> Customize.  Towards the end of the list you will see "Name for Echo".
 
-### Selecting the default UI
-"Make the TV in room x the default"
-"Use the TV in x"
-"context x"
+### Selecting the Default UI
+The Echo 
+
+* "Make the TV in the \<name\> the default"
+* "Use the TV in the \<name\>"
+* "context \<name\>"
 
 ## Miscellaneous Commands
 ### Wait
 If you want the Echo to continue waiting without ending your session, say "Wait".
+
+### Debug
+To enable debugging say "debug on". To turn it off sage "debug off". When debugging is enabled various information will be written to the logfile, which is not accessible to the user but is accessible to me and will help me fix problems. You may notice commands take a little longer to execute when debugging is on.
