@@ -6,13 +6,23 @@ TBD.
 The first time you invoke the skill you will be prompted to enter the Locator ID of your SageTV server.  If you do not know the Locator ID it can be found in the Setup -> System Information menu. When prompted speak each hexidecimal digit one at a time.  You should wait until the Echo repeats the digit before speaking the next.  If the Echo does not get a digit correct say "no" and then say the digit again.
 
 # Commands
+
 ## Commands that Act Upon Airings
 In SageTV every recording and video is an "Airing".  In this wiki I will use the terms interchangeably. When Airings are in focus you can do most of the same things that you are used to doing to recordings.  For example, you can:
 * Add it as a Favorite by saying "Add it as a Favorite".
 * Remove it as a Favorite by saying "Remove it as a Favorite".
+* Delete it by saying "Delete it".
 * Mark it Watched, or clear the Watched status by saying "Set it Watched", or "Clear Watched".
+* Set it as "Don't Like", or clear the "Don't Like" status by saying "Set Don't Like", or "Clear Don't Like".
+* etc.
 
-To watch the Airings say "Watch it in the \<name\>", or to watch it on he default UI just say "Watch it".  Note that the default UI behavior is explained in the section "Commands That Act Upon a Sage UI".
+You can also ask some basic information about the Airing such as:
+* "When did it record?"
+* "What was the original airing date?" or "When did it originally air?"
+* "What's the title?"
+
+
+To watch the Airing say "Watch it in the \<name\>", or to watch it on he default UI just say "Watch it".  Note that the default UI behavior is explained in the section "Commands That Act Upon a Sage UI".
 
 
 
@@ -23,11 +33,17 @@ In this wiki I will generally use the term "UI" or "context" to mean any SageTV 
 In order to name the UIs you will need to install the Echo Plugin through the Plugin Manager.  Once that is done go to Setup -> Detailed Setup -> Customize.  Towards the end of the list you will see "Name for Echo".
 
 ### Selecting the Default UI
-The Echo 
+TBD.
 
 * "Make the TV in the \<name\> the default"
 * "Use the TV in the \<name\>"
 * "context \<name\>"
+
+### Sending Raw Commands
+You can send "raw" commands directly to the UI just as if you had pressed a button on the remote control.  To do this first make sure you have selected a default UI then just say "command \<name\>". For example:
+* "Command pause" will pause a recording if it is playing.
+* "Command guide" will jump to the programming guide.
+* "Command options" will bring up the options menu.
 
 ## Miscellaneous Commands
 ### Wait
