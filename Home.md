@@ -90,7 +90,7 @@ You can send "raw" commands directly to the UI just as if you had pressed a butt
 
 ## Commands That Create Views
 
-A view is simply a set of recordings that have been automatically grouped and sorted. Currently the skill supports the following views:
+A view is simply a set of recordings or videos that have been automatically grouped and sorted. Currently the skill supports the following views:
 
 * "TV" or "Go to TV" will get all recordings, group them by name, sort the groups by title, then sort the episodes by original air date.
 * "Videos" or "Go to Videos" will get all videos, group them by name, sort the groups by title, then sort the episodes by original air date.
@@ -114,7 +114,7 @@ To customize these views start by saying "Get all recordings" or "Get all videos
 If you want the Echo to continue waiting without ending your session, say "Wait".
 
 ### Debug
-To enable debugging say "debug on". To turn it off sage "debug off". When debugging is enabled various information will be written to the logfile, which is not accessible to the user but is accessible to me and will help me fix problems. You may notice commands take a little longer to execute when debugging is on.
+To enable debugging say "debug on". To turn it off say "debug off". When debugging is enabled various information will be written to the logfile, which is not accessible to the user but is accessible to me and will help me fix problems. You may notice commands take a little longer to execute when debugging is on.
 
 ### Reboot
 To reboot your Sage server say "reboot". You will be asked to confirm the command before the server is rebooted.
