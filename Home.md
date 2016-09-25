@@ -48,9 +48,14 @@ Note that for filtering the default is "in", so "Filter in archived" and "Filter
 
 ### Grouping
 
-To group the Airings say "Group by title".
+To group the Airings say "Group by title". Currently this is the only grouping that is supported.
 
 ## Commands That Act Upon Groups
+
+### Navigation
+* To go to the next or previous group, say "next" or "previous".
+* To skip to a group that begins with a certain letter, say "skip to \<letter\>".
+* To go to the Airings in the group, say "select".
 
 ### Sorting and Filtering
 
