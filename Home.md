@@ -71,9 +71,9 @@ TBD.
 * "context \<name\>"
 
 If you specify a UI when you ask the command (for example, "play it in the living room") the skill will try to access that specific UI. If the UI is not available the command will not be executed. If you do not specify a UI in the command (for example, "watch it") the skill will:
-1. Use the UI that you have selected as the default. If it's not available then the skill will
-2. Use the first active named UI it finds. If it's not available then the skill will
-3. Use the first active UI it finds.
+* Use the UI that you have selected as the default. If it's not available then the skill will
+* Use the first active named UI it finds. If it's not available then the skill will
+* Use the first active UI it finds.
 
 
 ### Sending Raw Commands
