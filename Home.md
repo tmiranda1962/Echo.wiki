@@ -89,6 +89,7 @@ You can send "raw" commands directly to the UI just as if you had pressed a butt
 * "What's the locator ID?"
 * "Is anything recording?"
 * "What's currently recording?"
+* "What's new?"
 * "Are there any conflicts?"
 * "Are there any alerts?"
 * "Is my server up?"
@@ -105,3 +106,8 @@ To enable debugging say "debug on". To turn it off sage "debug off". When debugg
 
 ### Reboot
 To reboot your Sage server say "reboot". You will be asked to confirm the command before the server is rebooted.
+
+## Searching
+Searching is fairly limited at this time.  Due to the constraints of the Echo searching by title, or actor, or any random keyword is not possible.  It is only possible to search on fields that you already know the possible values.  For this reason right now you can only search by genre.
+
+To search by genre say "Search \<genre\>".  That will return a list of all Airings that match the genre. You can then filter, group, and sort the result to your liking.
