@@ -3,7 +3,17 @@
 ## Installation
 TBD.
 
-The first time you invoke the skill you will be prompted to enter the Locator ID of your SageTV server.  If you do not know the Locator ID it can be found in the Setup -> System Information menu. When prompted speak each hexidecimal digit one at a time.  You should wait until the Echo repeats the digit before speaking the next.  If the Echo does not get a digit correct say "no" and then say the digit again.
+The first time you invoke the skill you will be prompted to enter the Locator ID of your SageTV server.  If you do not know the Locator ID it can be found in the Setup -> System Information menu. When prompted speak each hexidecimal digit one at a time.  You should wait until the Echo repeats the digit before speaking the next.  If the Echo does not get a digit correct say "no" and then say the digit again. If you want to start over again say "Reset the locator".
+
+Once the last digit is spoken the skill will attempt to contact the server.
+
+## Quick Start
+
+Once you have successfully entered the locator ID I recommend you start by asking Alexa to open SageTV by saying "Alexa, open SageTV". The skill will tell you your system status and then ask you what to do next. To access your recordings say "Go to TV". Your "virtual view" will be recordings grouped by title.  
+
+To go to the next or previous group say "next" or "previous".  For details see the section "Commands That Act Upon Groups".
+
+To go to the recordings in the group say "select". (To go back to the groups say "back".)  For details about what you can do to recordings see the section "Commands that Act Upon Airings".
 
 # Commands
 
@@ -36,6 +46,14 @@ You can sort and filter the airings by saying things such as:
 
 Note that for filtering the default is "in", so "Filter in archived" and "Filter archived" will do the same thing.
 
+### Grouping
+
+To group the Airings say "Group by title".
+
+## Commands That Act Upon Groups
+
+### Sorting and Filtering
+
 ## Commands That Act Upon a Sage UI
 In this wiki I will generally use the term "UI" or "context" to mean any SageTV extender or SageClient. This section contains all of the commands that act upon Sage UIs.
 
@@ -52,12 +70,20 @@ TBD.
 * "Use the TV in the \<name\>"
 * "context \<name\>"
 
+If you specify a UI when you ask the command (for example, "play it in the living room") the skill will try to access that specific UI. If the UI is not available the command will not be executed. If you do not specify a UI in the command (for example, "watch it") the skill will:
+1. Use the UI that you have selected as the default. If it's not available then the skill will
+2. Use the first active named UI it finds. If it's not available then the skill will
+3. Use the first active UI it finds.
+
+
 ### Sending Raw Commands
 You can send "raw" commands directly to the UI just as if you had pressed a button on the remote control.  To do this first make sure you have selected a default UI then just say "command \<name\>". For example:
 * "Command pause" will pause a playback if a video is playing.
 * "Command guide" will jump to the programming guide.
 * "Command options" will bring up the options menu.
 * "Command volume up" will increase the volume.
+
+
 
 ## Commands That Return Status
 * "What's the locator ID?"
