@@ -9,7 +9,7 @@ Once the last digit is spoken the skill will attempt to contact the server.
 
 ## Quick Start
 
-Once you have successfully entered the locator ID I recommend you start by asking Alexa to open SageTV by saying "Alexa, open SageTV". The skill will tell you your system status and then ask you what to do next. To access your recordings say "Go to TV". Your "virtual view" will be recordings grouped by title.  
+Once you have successfully entered the locator ID I recommend you start by asking Alexa to open SageTV by saying "Alexa, open SageTV". The skill will tell you your system status and then ask you what to do next. To access your recordings say "Go to TV". Your "virtual view" will be recordings grouped by title.  (If you say "Go to videos" your virtual view will be all videos grouped by title.)
 
 To go to the next or previous group say "next" or "previous".  For details see the section "Commands That Act Upon Groups".
 
