@@ -20,18 +20,30 @@ You can also ask some basic information about the Airing such as:
 * "When did it record?"
 * "What was the original airing date?" or "When did it originally air?"
 * "What's the title?"
-* "
+
+To hear many of the details about the Airing say "tell me the details".
 
 
 To watch the Airing say "Watch it in the \<name\>", or to watch it on he default UI just say "Watch it".  Note that the default UI behavior is explained in the section "Commands That Act Upon a Sage UI".
 
+### Sorting and Filtering
 
+You can sort and filter the airings by saying things such as:
+* "Sort by title"
+* "Sort by date"
+* "Filter out watched"
+* "Filter in favorites"
+
+Note that for filtering the default is "in", so "Filter in archived" and "Filter archived" will do the same thing.
 
 ## Commands That Act Upon a Sage UI
 In this wiki I will generally use the term "UI" or "context" to mean any SageTV extender or SageClient. This section contains all of the commands that act upon Sage UIs.
 
 ### Naming The UIs
 In order to name the UIs you will need to install the Echo Plugin through the Plugin Manager.  Once that is done go to Setup -> Detailed Setup -> Customize.  Towards the end of the list you will see "Name for Echo".
+
+### Getting The Names
+To hear the names of the configured UIs say "what are the names of the extenders?"
 
 ### Selecting the Default UI
 TBD.
