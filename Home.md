@@ -88,7 +88,14 @@ You can send "raw" commands directly to the UI just as if you had pressed a butt
 * "Command options" will bring up the options menu.
 * "Command volume up" will increase the volume.
 
+## Commands That Create Views
 
+A view is simply a set of recordings that have been automatically grouped and sorted. Currently the skill supports the following views:
+
+* "TV" or "Go to TV" will get all recordings, group them by name, sort the groups by title, then sort the episodes by original air date.
+* "Videos" or "Go to Videos" will get all videos, group them by name, sort the groups by title, then sort the episodes by original air date.
+
+To customize these views start by saying "Get all recordings" or "Get all videos". Customize the view as you like by grouping, sorting and filtering, and then say "Save view". The next time you say "TV" or "Videos" the customized view will be restored.
 
 ## Commands That Return Status
 * "What's the locator ID?"
