@@ -127,5 +127,8 @@ To search by genre say "Search \<genre\>".  That will return a list of all Airin
 
 ## Alpha Testing
 
+If you want to be an alpha tester then send me your email address and I will authorize you to use the development version of the skill.
 
-[Setup instructions can be found here: ](https://developer.amazon.com/public/community/post/Tx2EN8P2AHAHO6Y/How-to-Add-Beta-Testers-to-Your-Skills-Before-You-Publish)
+You must first create a developer account in the Amazon Developer Portal located [here](https://developer.amazon.com/).
+
+Then, follow the instructions [here.](https://developer.amazon.com/public/community/post/Tx2EN8P2AHAHO6Y/How-to-Add-Beta-Testers-to-Your-Skills-Before-You-Publish) I will do steps 1 - 4. You must do steps 5 - 9.
