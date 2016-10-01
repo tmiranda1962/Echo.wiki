@@ -40,7 +40,6 @@ You can also ask some basic information about the Airing such as:
 
 To hear many of the details about the Airing say "tell me the details".
 
-
 To watch the Airing say "Watch it in the \<name\>", or to watch it on he default UI just say "Watch it".  Note that the default UI behavior is explained in the section "Commands That Act Upon a Sage UI".
 
 ### Sorting and Filtering
