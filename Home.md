@@ -124,6 +124,9 @@ To enable debugging say "debug on". To turn it off say "debug off". When debuggi
 ### Reboot
 To reboot your Sage server say "reboot". You will be asked to confirm the command before the server is rebooted.
 
+### Version
+This will tell you the software version.
+
 ### Wait
 If you want the Echo to continue waiting without ending your session, say "Wait".
 
