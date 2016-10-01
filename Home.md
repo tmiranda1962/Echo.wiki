@@ -20,7 +20,7 @@ To go to the next or previous group say "next" or "previous".  For details see t
 
 To go to the recordings in the group say "select". (To go back to the groups say "back".)  For details about what you can do to recordings see the section "Commands that Act Upon Airings".
 
-If you are in a large list of group you can say "skip to the letter \<letter\>", or "skip to the group \<group name\>".
+If you are in a large list or group you can say "skip to the letter \<letter\>", or "skip to the group \<group name\>".
 
 # Commands
 
