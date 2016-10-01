@@ -4,10 +4,12 @@
 
 * Install the "Sage for Echo" plugin. (Must be done on something other than a SageClient.)
 * Create a jetty user with the name "echo" and password "alexa-XXXX-XXXX-XXXX-XXXX" where the X's are your locator ID.
-* Jetty must be configured to use port 8080.
+* Jetty must be configured to use port 8080. (Note: There is a "Use port" command but it has not been fully tested. To use a port other than 8080, say "use port xxxx".)
 
 
 The first time you invoke the skill you will be prompted to enter the Locator ID of your SageTV server.  If you do not know the Locator ID it can be found in the Setup -> System Information menu. When prompted speak each hexidecimal digit one at a time.  You should wait until the Echo repeats the digit before speaking the next.  If the Echo does not get a digit correct say "no" and then say the digit again. If you want to start over again say "Reset the locator".
+
+To hear the current locator say "What is the current locator?".
 
 Once the last digit is spoken the skill will attempt to contact the server.
 
@@ -18,6 +20,8 @@ Once you have successfully entered the locator ID I recommend you start by askin
 To go to the next or previous group say "next" or "previous".  For details see the section "Commands That Act Upon Groups".
 
 To go to the recordings in the group say "select". (To go back to the groups say "back".)  For details about what you can do to recordings see the section "Commands that Act Upon Airings".
+
+If you are in a large list of group you can say "skip to the letter \<letter\>", or "skip to the group \<group name\>".
 
 # Commands
 
@@ -115,14 +119,20 @@ To customize these views start by saying "Get all recordings" or "Get all videos
 * "What's the status of my system?"
 
 ## Miscellaneous Commands
-### Wait
-If you want the Echo to continue waiting without ending your session, say "Wait".
 
 ### Debug
 To enable debugging say "debug on". To turn it off say "debug off". When debugging is enabled various information will be written to the logfile, which is not accessible to the user but is accessible to me and will help me fix problems. You may notice commands take a little longer to execute when debugging is on.
 
 ### Reboot
 To reboot your Sage server say "reboot". You will be asked to confirm the command before the server is rebooted.
+
+### Wait
+If you want the Echo to continue waiting without ending your session, say "Wait".
+
+### Wrap Lists
+This will control if lists (and groups) "wrap around".  If set to "off" then if you are the bottom of the list and say "next", you will not be able to go any further. If set to "on" you will be brought back to the top of the list.
+
+Note that this command is currently disabled.
 
 ## Searching
 Searching is fairly limited at this time.  Due to the constraints of the Echo searching by title, or actor, or any random keyword is not possible.  It is only possible to search on fields that you already know the possible values.  For this reason right now you can only search by genre.
