@@ -133,7 +133,7 @@ If you want the Echo to continue waiting without ending your session, say "Wait"
 ### Wrap Lists
 This will control if lists (and groups) "wrap around".  If set to "off" then if you are the bottom of the list and say "next", you will not be able to go any further. If set to "on" you will be brought back to the top of the list.
 
-Note that this command is currently disabled.
+To change this setting say "List wrap \<on or off\>", or "Set list wrapping \<on or off\>".
 
 ## Searching
 Searching is fairly limited at this time.  Due to the constraints of the Echo searching by title, or actor, or any random keyword is not possible.  It is only possible to search on fields that you already know the possible values.  For this reason right now you can only search by genre.
