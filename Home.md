@@ -138,7 +138,10 @@ To change this setting say "List wrap \<on or off\>", or "Set list wrapping \<on
 ## Searching
 Searching is fairly limited at this time.  Due to the constraints of the Echo searching by title, or actor, or any random keyword is not possible.  It is only possible to search on fields that you already know the possible values.  For this reason right now you can only search by genre.
 
-To search by genre say "Search \<genre\>".  That will return a list of all Airings that match the genre. You can then filter, group, and sort the result to your liking.
+To search by genre say "Search \<genre\>".  That will return a list of all Airings that match the genre. You can then filter, group, and sort the result to your liking. Note that this will return all of the Airings in the SAge database (past, present and future).
+
+To get recorded shows with a particular genre say "Get \<genre\> recordings."
+To get recorded movieswith a particular genre say "Get \<genre\> movies."
 
 ## Alpha Testing
 
