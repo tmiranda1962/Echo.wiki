@@ -3,7 +3,7 @@
 ## Installation (Alpha Users)
 
 * Create a developer account in the Amazon Developer Portal located [here](https://developer.amazon.com/).
- Then, follow the instructions [here.](https://developer.amazon.com/public/community/post/Tx2EN8P2AHAHO6Y/How-to-Add-Beta-Testers-to-Your-Skills-Before-You-Publish) I will do steps 1 - 4. You must do steps 5 - 9.
+ (Make sure you use the same email address as you used to register your Echo or Dot.) Then, follow the instructions [here.](https://developer.amazon.com/public/community/post/Tx2EN8P2AHAHO6Y/How-to-Add-Beta-Testers-to-Your-Skills-Before-You-Publish) I will do steps 1 - 4. You must do steps 5 - 9.
 * Unzip the manifest I email you and copy it to the Sage install directory. (That's where the SageTV executable is located.)
 * Install the "Sage for Echo" plugin. (Must be done on something other than a SageClient.)
 * If I emailed you a file called echoFunctions unzip it and place it in the sagex/services directory. (Overwrite the existing echoFunctions.js file.)
