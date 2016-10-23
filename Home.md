@@ -10,6 +10,7 @@
 * Create a jetty user with the name "echo" and password "alexa-XXXX-XXXX-XXXX-XXXX" where the X's are your locator ID. Do this by editing the realm.properties file located in the jetty/etc directory on your Sage server. The line should look like this: `echo: alexa-XXXX-XXXX-XXXX-XXXX,user`. Note that passwords are case sensitive and all characters other than "alexa" MUST be upper case. If you do not know the locator ID it can be found in the System Information menu.
 * Jetty must be configured to use port 8080. (Note: There is a "Use port" command but it has not been fully tested. To use a port other than 8080, say "use port xxxx".)
 * Configure port forwarding on your router making sure the port being used by Jetty is forwarded to your Sage server.
+* Reboot your server.
 
 The first time you invoke the skill you will be prompted to enter the Locator ID of your SageTV server.  If you do not know the Locator ID it can be found in the Setup -> System Information menu. When prompted speak each hexidecimal digit one at a time.  You should wait until the Echo repeats the digit before speaking the next.  If the Echo does not get a digit correct say "no" and then say the digit again. If you want to start over again say "Reset the locator".
 
