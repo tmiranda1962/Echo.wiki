@@ -28,7 +28,7 @@ To go to the recordings in the group say "select". (To go back to the groups say
 
 If you are in a large list or group you can say "skip to the letter \<letter\>", or "skip to the group \<group name\>".
 
-To play a recording say "play the first episode of <show name>." This functionality is still in the "alpha" stage.
+To play a recording say "play the first episode of \<show name\>." This functionality is still in the "alpha" stage.
 
 # Commands
 
