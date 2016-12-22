@@ -149,12 +149,5 @@ Searching is fairly limited at this time.  Due to the constraints of the Echo se
 To search by genre say "Search \<genre\>".  That will return a list of all Airings that match the genre. You can then filter, group, and sort the result to your liking. Note that this will return all of the Airings in the SAge database (past, present and future).
 
 To get recorded shows with a particular genre say "Get \<genre\> recordings."
-To get recorded movieswith a particular genre say "Get \<genre\> movies."
+To get recorded movies with a particular genre say "Get \<genre\> movies."
 
-## Alpha Testing
-
-If you want to be an alpha tester then send me your email address and I will authorize you to use the development version of the skill.
-
-You must first create a developer account in the Amazon Developer Portal located [here](https://developer.amazon.com/).
-
-Then, follow the instructions [here.](https://developer.amazon.com/public/community/post/Tx2EN8P2AHAHO6Y/How-to-Add-Beta-Testers-to-Your-Skills-Before-You-Publish) I will do steps 1 - 4. You must do steps 5 - 9.
