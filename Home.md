@@ -8,7 +8,7 @@
 * Install the "Sage for Echo" plugin. (Must be done on something other than a SageClient.)
 * If I emailed you a file called echoFunctions unzip it and place it in the sagex/services directory. (Overwrite the existing echoFunctions.js file.)
 * Create a jetty user with the name "echo" and password "alexa-XXXX-XXXX-XXXX-XXXX" where the X's are your locator ID. Do this by editing the realm.properties file located in the jetty/etc directory on your Sage server. The line should look like this: `echo: alexa-XXXX-XXXX-XXXX-XXXX,user`. Note that passwords are case sensitive and all characters other than "alexa" MUST be upper case. If you do not know the locator ID it can be found in the System Information menu.
-* Jetty must be configured to use port 8080. (Note: There is a "Use port" command but it has not been fully tested. To use a port other than 8080, say "use port xxxx".)
+* The default configuration assumes Jetty uses port 8080. To use a port other than 8080, say "use port xxxx". You will be prompted to enter a port number if the skill can't connect on port 8080.
 * Configure port forwarding on your router making sure the port being used by Jetty is forwarded to your Sage server.
 * Reboot your server.
 
