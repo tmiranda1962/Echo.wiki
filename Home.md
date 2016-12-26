@@ -4,6 +4,8 @@
 
 Please note: If I have granted you access to the skill you are actually registered as a developer of the skill.  As such you can edit various settings or even delete the skill. Please don't! Feel free to poke around (looking at the "interaction model" may be interesting) but don't change anything!
 
+Step By Step Instructions:
+
 * Create a developer account in the Amazon Developer Portal located [here](https://developer.amazon.com/).
  (Make sure you use the same email address as you used to register your Echo or Dot.) Then, follow the instructions [here.](https://developer.amazon.com/public/community/post/Tx2EN8P2AHAHO6Y/How-to-Add-Beta-Testers-to-Your-Skills-Before-You-Publish) I will do steps 1 - 4. You must do steps 5 - 9.
 * Unzip the manifest I email you and copy it to the Sage install directory. (That's where the SageTV executable is located.)
