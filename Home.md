@@ -20,7 +20,9 @@ Once the last digit is spoken the skill will attempt to contact the server.
 
 ## Quick Start
 
-Once you have successfully entered the locator ID I recommend you start by asking Alexa to open SageTV by saying "Alexa, open SageTV". The skill will tell you your system status and then ask you what to do next. To access your recordings say "Go to TV". Your "virtual view" will be recordings grouped by title.  (If you say "Go to videos" your virtual view will be all videos grouped by title.)
+Once you have successfully entered the locator ID I recommend you start by asking Alexa to open SageTV by saying "Alexa, open SageTV". The skill will tell you your system status and then ask you what to do next. To access your recordings say "Go to TV". Your "virtual view" will be recordings grouped by title.  (If you say "Go to videos" your virtual view will be all videos grouped by title.) 
+
+Note that this will not cause anything visible to happen on your TV.
 
 To go to the next or previous group say "next" or "previous".  For details see the section "Commands That Act Upon Groups".
 
@@ -29,6 +31,8 @@ To go to the recordings in the group say "select". (To go back to the groups say
 If you are in a large list or group you can say "skip to the letter \<letter\>", or "skip to the group \<group name\>".
 
 To play a recording say "play the first episode of \<show name\>" or just "play the latest episode of \<show name\>".  This functionality is still in the "alpha" stage.
+
+The show will play on the first instance of SageTV the skill can find.  To use a particular TV use the UI Mod plugin to name your TVs (under Setup -> Detailed Setup -> Customize) and pick a name for the TV. Then say "use the TV in the \<room name\>".
 
 # Commands
 
@@ -77,13 +81,14 @@ To group the Airings say "Group by title". Currently this is the only grouping t
 In this wiki I will generally use the term "UI" or "context" to mean any SageTV extender or SageClient. This section contains all of the commands that act upon Sage UIs.
 
 ### Naming The UIs
-In order to name the UIs you will need to install the Echo Plugin through the Plugin Manager.  Once that is done go to Setup -> Detailed Setup -> Customize.  Towards the end of the list you will see "Name for Echo".
+In order to name the UIs (TVs) you will need to install the Echo UI Mod Plugin through the Plugin Manager.  Once that is done go to Setup -> Detailed Setup -> Customize.  Towards the end of the list you will see "Name for Echo".
 
 ### Getting The Names
 To hear the names of the configured UIs say "what are the names of the extenders?"
 
 ### Selecting the Default UI
-TBD.
+
+By default when you watch something it will be displayed on the first TV the skill finds OR the TV you have specified as the default.  To make a particular TV the default you can say any of the following:
 
 * "Make the TV in the \<name\> the default"
 * "Use the TV in the \<name\>"
@@ -93,7 +98,6 @@ If you specify a UI when you ask the command (for example, "play it in the livin
 * Use the UI that you have selected as the default. If it's not available then the skill will
 * Use the first active named UI it finds. If it's not available then the skill will
 * Use the first active UI it finds.
-
 
 ### Sending Raw Commands
 You can send "raw" commands directly to the UI just as if you had pressed a button on the remote control.  To do this first make sure you have selected a default UI then just say "command \<name\>". For example:
